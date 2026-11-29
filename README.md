@@ -10,16 +10,21 @@ My academic interests include Management Information Systems, business intellige
 
 ## 🎓 Certifications
 
-- Google Data Analytics Professional Certificate
-- Mathematics for Machine Learning and Data Science
+### Google Data Analytics Professional Certificate
+
+[![Google Data Analytics Badge](google-data-analytics-professional-certificate-v-3.png)](https://www.credly.com/badges/22e5c982-3793-4c65-b3da-78af09ca8d6d/public_url)
+
+- [View Certificate on Coursera](https://coursera.org/share/1e203c8f98fbca5a80e6d12789ab9a21)
+- [Verify Digital Badge on Credly](https://www.credly.com/badges/22e5c982-3793-4c65-b3da-78af09ca8d6d/public_url)
 
 ---
 
 ## 🛠️ Tools & Skills
 
 - **Data Preparation:** Google Sheets
+- **Data Querying:** SQL
+- **Data Analysis:** Python
 - **Data Visualization:** Tableau Public
-- **Data Analysis:** Data Cleaning, Exploratory Data Analysis, Pivot Tables, and KPI Analysis
 - **Business Intelligence:** Interactive Dashboards and Descriptive Analysis
 
 ---
